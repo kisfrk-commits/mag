@@ -1,0 +1,49 @@
+/* Aanvulling op de originele stylesheet: alleen wat de statische kopie
+   nodig heeft omdat de componenten hier geen JavaScript hebben. */
+
+sl-text-field:focus-within {
+  outline-color: var(--sl-color-border-focused);
+}
+
+/* dropdown van de schoolzoeker */
+.input-drop-down-container {
+  width: 100%;
+  position: relative;
+}
+
+.input-drop-down-list {
+  max-height: 30vh;
+  overflow-y: auto;
+}
+
+.input-drop-down-list-item.selected {
+  background-color: var(--sl-color-background-accent-blue-subtle);
+}
+
+.input-drop-down-no-results {
+  color: var(--sl-color-foreground-subtlest);
+}
+
+/* inlogscherm */
+.login-school {
+  color: var(--sl-color-foreground-subtle);
+  font-size: var(--sl-text-new-body-md);
+  margin: 0 0 0.75rem;
+}
+
+.login-error {
+  color: var(--sl-color-foreground-negative-plain);
+  font-size: var(--sl-text-new-body-md);
+  margin: 0.75rem 0 0;
+}
+
+#login-form sl-button {
+  width: 100%;
+  margin-top: 1.25rem;
+}
+
+.back-link {
+  display: inline-block;
+  margin-top: 1rem;
+  font-size: var(--sl-text-new-body-md);
+}
